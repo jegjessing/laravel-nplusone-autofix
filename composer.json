@@ -2,7 +2,7 @@
     "name": "jegjessing/laravel-nplusone-autofix",
     "description": "Reads N+1 query warnings recorded by a runtime detector, asks Claude for a minimal Eloquent fix, applies the patch, and clears the row. Ships an artisan command for Laravel 11/12/13.",
     "license": "MIT",
-    "keywords": ["laravel", "n+1", "eloquent", "performance", "claude", "anthropic", "autofix"],
+    "keywords": ["laravel", "n-plus-one", "eloquent", "performance", "claude", "anthropic", "autofix"],
     "authors": [
         {
             "name": "Jarl Gjessing",
